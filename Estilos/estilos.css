@@ -1,0 +1,116 @@
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    font-family: 'Bebas Neue', cursive;
+}
+h1, h2 {
+    font-family: 'Bebas Neue', cursive;
+}
+/*navegacion*/
+.navegacion {
+    background-color: #4FA19E;
+    padding: 10px;
+}
+.navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+.navegacion a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+/*presentacion*/
+.presentacion {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 10px;
+}
+.presentacion img {
+    width: 150px;
+    border-radius: 60px;
+}
+/*descripcion*/
+.descripcion {
+    background-color: #f2f2f2;
+    padding: 20px 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+}
+.descripcion p {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.6;
+    font-style: normal;
+}
+.descripcion img {
+    width: 600px;
+    margin-top: 25px;
+}
+.descripcion li{
+    font-family: "Bebas Neue", cursive;
+    font-size: 20px;
+}
+/*lenguajes*/
+.lenguajes {
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 10px;
+}
+.lenguajes li {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.2rem;
+}
+/*contactos*/
+.contactos {
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 10px;
+}
+.contactos img {
+    width: 30px;
+}
+.contactos li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Asul", sans-serif;
+    font-style: italic;
+}
+/*formulario*/
+.formulario {
+    background-color: #4FA19E;
+    padding: 15px;
+    border-radius: 10px;
+}
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.formulario textarea {
+    resize: none;
+}
+.formulario input[type="submit"] {
+    background: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* RESPONSIVE FIX */
+@media (max-width: 768px) {
+    .navegacion ul {
+        flex-direction: column;
+        text-align: center;
+    }
+}

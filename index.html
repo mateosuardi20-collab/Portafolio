@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Portfolio de Mateo Rodríguez, estudiante de ingeniería en sistemas de información">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Mateo Rodriguez</title>
+    <link rel="stylesheet" href="Estilos/estilos.css">
+    <!--GoogleF-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asul:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <!--Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<header class="navegacion">
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="HTML/proyectos.html">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container mt-4">
+<!-- parte de presentacion-->
+    <section class="presentacion row align-items-center">
+        <div class="col-md-3 text-center">
+            <img src="Imagenes/foto_perfil.jpeg" alt="Foto de perfil de Mateo Rodriguez">
+        </div>
+        <div class="col-md-9 presentacion-text">
+            <h1>Mateo Rodriguez</h1>
+            <h2>Estudiante de Ingeniería en Sistemas de Información</h2>
+        </div>
+    </section>
+<!--descripcion-->
+    <section class="descripcion mt-3">
+        <p>
+            Acá van a ver mis habilidades, proyectos y experiencia laboral.
+            <span>También mis datos personales y contacto.</span>
+        </p>
+    </section>
+<!--lista de lenguajes-->
+    <section class="lenguajes mt-3">
+        <h2>Lenguajes que manejo</h2>
+        <ul class="leng">
+            <li>Python</li>
+            <li>C++</li>
+            <li>Kotlin</li>
+            <li>Dr.Racket</li>
+        </ul>
+    </section>
+<!--la parte de contactos-->
+    <section id="contacto" class="contactos mt-3">
+        <h2>Contacto</h2>
+        <ul>
+            <li>Email: mateosuardi20@gmail.com</li>
+            <li>
+                LinkedIn:
+                <a href="https://linkedin.com" target="_blank">
+                    <img src="Imagenes/linkedin.png" alt="LinkedIn">
+                </a>
+            </li>
+            <li>
+                GitHub:
+                <a href="https://github.com" target="_blank">
+                    <img src="Imagenes/github.png" alt="GitHub">
+                </a>
+            </li>
+        </ul>
+    </section>
+<!--formulario-->
+    <section class="formulario mt-3">
+        <form>
+            <h2>Deja tu consulta</h2>
+
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Email" required>
+
+            <textarea placeholder="Tu consulta" required></textarea>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+</main>
+<footer class="text-center mt-4">
+    <p>© 2026 Mateo Rodriguez</p>
+</footer>
+</body>
+</html>
